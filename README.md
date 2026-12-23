@@ -88,21 +88,23 @@ Performed data aggregation, customer segmentation, trend analysis and visualizat
 | Highest Category Sales | 5,512,571.65 |
 | High-Value Customers | 500 |
 | Low-Value Customers | 500 |
-| Highest Sales Month | December 2023 |
-| Lowest Sales Month | June 2023 |
+| Highest Sales Month | October 2023 |
+| Lowest Sales Month | January 2023 |
 | Declining Customers | 237 |
-| Weekday Total Sales | 14,046,373.40 |
-| Weekend Total Sales | 6,798,822.55 |
-| Weekday Average Daily Sales | 17,939.17 |
-| Weekend Average Daily Sales | 21,721.48 |
+| Weekday Total Sales | 13,463,164.00 |
+| Weekend Total Sales | 7,382,031.95 |
+| Weekday Average Daily Sales | 17,194.33 |
+| Weekend Average Daily Sales | 23,584.77 |
+
 
 ## Business Insights
 
 - Clothing is the highest revenue-generating product category.
 - Customers were segmented into high-value and low-value groups based on median customer spending.
 - Approximately 23.7% of customers showed a continuous decline in purchase frequency between 2023 and 2025.
+- October 2023 recorded the highest monthly sales, while January 2023 recorded the lowest.
 - Weekdays generated higher overall sales.
-- Weekends generated approximately 21.1% higher average daily sales than weekdays.
+- Weekends generated approximately 37.17% higher average daily sales than weekdays.
 
 ## Business Recommendations
 
@@ -150,3 +152,4 @@ This project demonstrates how Python can be used to analyze retail customer purc
 The analysis helps identify customer spending patterns, high-performing product categories, purchasing trends and potential customer retention opportunities.
 
 These insights can support data-driven decisions in retail business operations.
+
